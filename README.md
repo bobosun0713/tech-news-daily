@@ -9,9 +9,9 @@
 | 領域 | 今日最重要一則 |
 |------|--------------|
 | 🎨 前端 | [Vite 8.4.0-beta.2：改善外掛錯誤診斷並修正建置問題 (v8.4.0-beta.2)](./frontend/daily/2026-11-25.md) |
-| ⚙️ 後端 | [Xeno.JS Node.js 24 基準測試：比較 NestJS 與 node:http (Xeno.JS Benchmarks on Node.js 24: Comparing with NestJS and node:http)](./backend/daily/2026-11-28.md) |
+| ⚙️ 後端 | [以薄型 Node.js 轉接層，讓 AI 代理安全讀取難以改寫的舊系統 (Putting an AI Agent in Front of a System You Can't Rewrite: A Thin Adapter in Node)](./backend/daily/2026-11-30.md) |
 | 🤖 AI | [以 ADB 操控 Android：不再反覆截圖或傾倒原始 XML (Driving Android Phones Over ADB Without Screenshot Loops or Raw XML Dumps)](./ai/daily/2026-11-28.md) |
-| 🛡️ 資安 | [1Password 員工 GitHub 帳號遭入侵，部分客戶資料外洩 (Update on a security incident involving 1Password’s backend systems)](./security/daily/2026-11-26.md) |
+| 🛡️ 資安 | [美國空軍 Cloud One 多雲平臺遭入侵，影響範圍尚未明朗](./security/daily/2026-11-30.md) |
 
 ---
 
