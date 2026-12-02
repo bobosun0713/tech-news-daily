@@ -8,10 +8,10 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [Vite 8.4.0-beta.2：改善外掛錯誤診斷並修正建置問題 (v8.4.0-beta.2)](./frontend/daily/2026-11-25.md) |
-| ⚙️ 後端 | [以薄型 Node.js 轉接層，讓 AI 代理安全讀取難以改寫的舊系統 (Putting an AI Agent in Front of a System You Can't Rewrite: A Thin Adapter in Node)](./backend/daily/2026-11-30.md) |
-| 🤖 AI | [以 ADB 操控 Android：不再反覆截圖或傾倒原始 XML (Driving Android Phones Over ADB Without Screenshot Loops or Raw XML Dumps)](./ai/daily/2026-11-28.md) |
-| 🛡️ 資安 | [美國空軍 Cloud One 多雲平臺遭入侵，影響範圍尚未明朗](./security/daily/2026-11-30.md) |
+| 🎨 前端 | [Vite + React 單頁應用實作逐路由預渲染與發布閘門 (How we prerendered a Vite + React SPA on Firebase Hosting for SEO without migrating to Next.js)](./frontend/daily/2026-12-02.md) |
+| ⚙️ 後端 | [Node.js BullMQ 背景工作可靠性：避免重複扣款與漏單 (Reliable Background Jobs in Node.js with BullMQ: Paid Twice, Still No Cake)](./backend/daily/2026-12-02.md) |
+| 🤖 AI | [Freehand：把 Bitter Lesson 帶進 Agent Harness (Freehand: The Bitter Lesson Comes to Agent Harnesses)](./ai/daily/2026-12-02.md) |
+| 🛡️ 資安 | [Django 6.1.4、6.0.11、5.2.20 修補七項安全漏洞 (Django security releases issued: 6.1.4, 6.0.11, and 5.2.20)](./security/daily/2026-12-02.md) |
 
 ---
 

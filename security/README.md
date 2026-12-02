@@ -10,6 +10,7 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-02](./daily/2026-12-02.md) — Django 6.1.4、6.0.11、5.2.20 修補七項安全漏洞 (Django security releases issued: 6.1.4, 6.0.11, and 5.2.20)
 - [2026-11-30](./daily/2026-11-30.md) — 美國空軍 Cloud One 多雲平臺遭入侵，影響範圍尚未明朗
 - [2026-11-26](./daily/2026-11-26.md) — 1Password 員工 GitHub 帳號遭入侵，部分客戶資料外洩 (Update on a security incident involving 1Password’s backend systems)
 - [2026-11-25](./daily/2026-11-25.md) — Hex.pm 套件登錄站遭 CVSS 10.0 漏洞入侵，六台伺服器受影響 (Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers)
