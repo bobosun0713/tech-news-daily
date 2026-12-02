@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-02](./daily/2026-12-02.md) — Node.js BullMQ 背景工作可靠性：避免重複扣款與漏單 (Reliable Background Jobs in Node.js with BullMQ: Paid Twice, Still No Cake)
 - [2026-11-30](./daily/2026-11-30.md) — 以薄型 Node.js 轉接層，讓 AI 代理安全讀取難以改寫的舊系統 (Putting an AI Agent in Front of a System You Can't Rewrite: A Thin Adapter in Node)
 - [2026-11-28](./daily/2026-11-28.md) — Xeno.JS Node.js 24 基準測試：比較 NestJS 與 node:http (Xeno.JS Benchmarks on Node.js 24: Comparing with NestJS and node:http)
 - [2026-11-26](./daily/2026-11-26.md) — 單一執行檔形式的 PostgreSQL 工具 (Minipg: PostgreSQL as a Single Executable)
 - [2026-11-23](./daily/2026-11-23.md) — Webhook 簽章每 300 筆就有 1 筆失敗：問題出在 JSON 重序列化 (Our webhook signature check failed 1 in 300 events)
 - [2026-11-22](./daily/2026-11-22.md) — 舊日誌表中的 32 位整數，如何讓 Clickpost 訂單停擺 54 分鐘 (The column nobody monitored: how a 32-bit integer stopped Clickpost's orders for 54 minutes)
 - [2026-11-20](./daily/2026-11-20.md) — AWS Emulator 首週外部評測：服務保真度落差與 IAM 限制 (AWS Releases a Free Local Emulator of AWS Built Entirely by Agents)
-- [2026-11-17](./daily/2026-11-17.md) — 微軟推出 .NET 11：C# 15 聯集型別、Native AOT CLI 與 MAUI 預設 CoreCLR (Microsoft Releases .NET 11: C# 15 Union Types, Native AOT CLI Host, and CoreCLR by Default in MAUI)
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,6 +25,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-11-17](./archives/2026-11-page-1.md) — 微軟推出 .NET 11：C# 15 聯集型別、Native AOT CLI 與 MAUI 預設 CoreCLR (Microsoft Releases .NET 11: C# 15 Union Types, Native AOT CLI Host, and CoreCLR by Default in MAUI)
 - [2026-11-16](./archives/2026-11-page-1.md) — OpenSSH musl 驗證繞過漏洞傳出遭實際利用，Alpine 使用者應立即修補 (Alpine Linux Users Urged to Patch OpenSSH Authentication Flaw)
 - [2026-11-15](./archives/2026-11-page-1.md) — Kiri 推出跨平台 Docker 相容容器工具 Beta (Kiri – The Modern Container Runtime)
 - [2026-11-14](./archives/2026-11-page-1.md) — Node.js 將 debounce、throttle 與 PKCS#12 解析納入核心模組 (Node.js Brings Debounce, Throttle, and PKCS#12 Parsing Into Core Modules)
