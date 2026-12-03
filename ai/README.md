@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-03](./daily/2026-12-03.md) — 綠燈 CI，錯誤仍在：LLM 代理消除警告卻保留 Bug (Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug)
 - [2026-12-02](./daily/2026-12-02.md) — Freehand：把 Bitter Lesson 帶進 Agent Harness (Freehand: The Bitter Lesson Comes to Agent Harnesses)
 - [2026-11-28](./daily/2026-11-28.md) — 以 ADB 操控 Android：不再反覆截圖或傾倒原始 XML (Driving Android Phones Over ADB Without Screenshot Loops or Raw XML Dumps)
 - [2026-11-26](./daily/2026-11-26.md) — PyRUA-Dex：以程式代理學習雙手靈巧操作策略 (PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents)
 - [2026-11-25](./daily/2026-11-25.md) — OpenHands 1.46：團隊對話管理、意見回饋與 Git 同步控制 (v1.46.0)
 - [2026-11-24](./daily/2026-11-24.md) — AutoPILOT：即時遊戲的視覺代理 Harness (AutoPILOT: A Visual Agent Harness for Real-Time Gameplay)
 - [2026-11-23](./daily/2026-11-23.md) — Clover-35B-A3B-Preview 技術報告 (Clover-35B-A3B-Preview Technical Report)
-- [2026-11-22](./daily/2026-11-22.md) — 讓 Claude Code 自主工作 8 小時：以 hook 控制風險的實作 (I let Claude Code work alone for 8 hours. Here is the hook that made it safe)
 <!-- DAILY_INDEX_END -->
 ---
 

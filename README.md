@@ -10,8 +10,8 @@
 |------|--------------|
 | 🎨 前端 | [Vite + React 單頁應用實作逐路由預渲染與發布閘門 (How we prerendered a Vite + React SPA on Firebase Hosting for SEO without migrating to Next.js)](./frontend/daily/2026-12-02.md) |
 | ⚙️ 後端 | [Node.js BullMQ 背景工作可靠性：避免重複扣款與漏單 (Reliable Background Jobs in Node.js with BullMQ: Paid Twice, Still No Cake)](./backend/daily/2026-12-02.md) |
-| 🤖 AI | [Freehand：把 Bitter Lesson 帶進 Agent Harness (Freehand: The Bitter Lesson Comes to Agent Harnesses)](./ai/daily/2026-12-02.md) |
-| 🛡️ 資安 | [Django 6.1.4、6.0.11、5.2.20 修補七項安全漏洞 (Django security releases issued: 6.1.4, 6.0.11, and 5.2.20)](./security/daily/2026-12-02.md) |
+| 🤖 AI | [綠燈 CI，錯誤仍在：LLM 代理消除警告卻保留 Bug (Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug)](./ai/daily/2026-12-03.md) |
+| 🛡️ 資安 | [鴻海證實資訊系統遭到攻擊，駭客聲稱竊得 55 GB 敏感資料並索討贖金](./security/daily/2026-12-03.md) |
 
 ---
 
