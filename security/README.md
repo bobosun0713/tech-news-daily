@@ -10,6 +10,7 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-04](./daily/2026-12-04.md) — TWCERT/CC 通知疑似受 Operation ShadowCloud 影響組織並提供入侵指標
 - [2026-12-03](./daily/2026-12-03.md) — 鴻海證實資訊系統遭到攻擊，駭客聲稱竊得 55 GB 敏感資料並索討贖金
 - [2026-12-02](./daily/2026-12-02.md) — Django 6.1.4、6.0.11、5.2.20 修補七項安全漏洞 (Django security releases issued: 6.1.4, 6.0.11, and 5.2.20)
 - [2026-11-30](./daily/2026-11-30.md) — 美國空軍 Cloud One 多雲平臺遭入侵，影響範圍尚未明朗
