@@ -8,8 +8,8 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [Vite + React 單頁應用實作逐路由預渲染與發布閘門 (How we prerendered a Vite + React SPA on Firebase Hosting for SEO without migrating to Next.js)](./frontend/daily/2026-12-02.md) |
-| ⚙️ 後端 | [CircleCI 擴充智慧測試：降低 CI/CD 成本並加速 AI 驅動開發 (CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development)](./backend/daily/2026-12-04.md) |
+| 🎨 前端 | [免費瀏覽器工作室提供 20 款動態 Bento 元件 (I built a free in-browser studio for 20 animated bento widgets)](./frontend/daily/2026-12-06.md) |
+| ⚙️ 後端 | [Webhook 接收可靠性實作：SHA-256 冪等鍵、指數退避與 SQLite WAL (Zero-Loss Webhooks: SHA-256 Idempotency, Exponential Backoff & SQLite WAL (+ Free Browser Lab))](./backend/daily/2026-12-06.md) |
 | 🤖 AI | [Qwen4-35B-A3B 開放權重模型登場：原生百萬 token 多模態 MoE (Welcome Qwen 4: Cutting-edge intelligence on-device)](./ai/daily/2026-12-04.md) |
 | 🛡️ 資安 | [TWCERT/CC 通知疑似受 Operation ShadowCloud 影響組織並提供入侵指標](./security/daily/2026-12-04.md) |
 
