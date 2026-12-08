@@ -8,10 +8,10 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [免費瀏覽器工作室提供 20 款動態 Bento 元件 (I built a free in-browser studio for 20 animated bento widgets)](./frontend/daily/2026-12-06.md) |
-| ⚙️ 後端 | [Webhook 接收可靠性實作：SHA-256 冪等鍵、指數退避與 SQLite WAL (Zero-Loss Webhooks: SHA-256 Idempotency, Exponential Backoff & SQLite WAL (+ Free Browser Lab))](./backend/daily/2026-12-06.md) |
-| 🤖 AI | [Qwen4-35B-A3B 開放權重模型登場：原生百萬 token 多模態 MoE (Welcome Qwen 4: Cutting-edge intelligence on-device)](./ai/daily/2026-12-04.md) |
-| 🛡️ 資安 | [TWCERT/CC 通知疑似受 Operation ShadowCloud 影響組織並提供入侵指標](./security/daily/2026-12-04.md) |
+| 🎨 前端 | [Vite 8.4.2：改善外掛診斷、Svelte 掃描與建置效能 (v8.4.2)](./frontend/daily/2026-12-08.md) |
+| ⚙️ 後端 | [Amazon API Gateway 新增 API Portal，盤點 API 與 AI 端點 (Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints)](./backend/daily/2026-12-08.md) |
+| 🤖 AI | [Nanolize Code with Agents：以代理精簡程式庫，同時保留行為 (Nanolize Code with Agents)](./ai/daily/2026-12-08.md) |
+| 🛡️ 資安 | [NHN Cloud 遭入侵牽連 PAYCO，逾 600 萬會員資料外洩；SAP 修補兩項 CVSS 10.0 漏洞](./security/daily/2026-12-08.md) |
 
 ---
 
