@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-09](./daily/2026-12-09.md) — 以單一建置服務兩個網站：為桌面應用打造獨立入口 (One Build, Two Websites: Giving My Free Desktop App a Home of Its Own)
 - [2026-12-08](./daily/2026-12-08.md) — Vite 8.4.2：改善外掛診斷、Svelte 掃描與建置效能 (v8.4.2)
 - [2026-12-06](./daily/2026-12-06.md) — 免費瀏覽器工作室提供 20 款動態 Bento 元件 (I built a free in-browser studio for 20 animated bento widgets)
 - [2026-12-02](./daily/2026-12-02.md) — Vite + React 單頁應用實作逐路由預渲染與發布閘門 (How we prerendered a Vite + React SPA on Firebase Hosting for SEO without migrating to Next.js)
 - [2026-11-25](./daily/2026-11-25.md) — Vite 8.4.0-beta.2：改善外掛錯誤診斷並修正建置問題 (v8.4.0-beta.2)
 - [2026-11-24](./daily/2026-11-24.md) — W3C 首度發布游標驅動動畫草案 (First Public Working Draft: Pointer-driven Animations Module Level 1)
 - [2026-11-22](./daily/2026-11-22.md) — 實測 130 個 Next.js 網站頁面：HTML 可見文字不到 3%，Brotli 傳輸量少 41% (Googlebot Reads 2MB of HTML. I Measured 130 Pages on My Next.js Sites: Under 3% Was Text)
-- [2026-11-18](./daily/2026-11-18.md) — Vercel 推出 UI SDK，供 AI 代理組合可重用 UI 行為 (Vercel Releases UI SDK for Agents to Compose UI from Reusable Behaviors)
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,6 +25,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-11-18](./archives/2026-11-page-1.md) — Vercel 推出 UI SDK，供 AI 代理組合可重用 UI 行為 (Vercel Releases UI SDK for Agents to Compose UI from Reusable Behaviors)
 - [2026-11-17](./archives/2026-11-page-1.md) — 修正 Vite 建置的 Forge Custom UI 部署空白頁：改用相對資源路徑 (Forge Custom UI blank page after deploy: Vite asset paths)
 - [2026-11-15](./archives/2026-11-page-1.md) — 實測 Server Components 對內容網站 JavaScript 傳輸量的影響 (Two of our 1,029 page files are client components, and two pages 23 KB apart in HTML ship byte-identical JavaScript)
 - [2026-11-14](./archives/2026-11-page-1.md) — 逐一按 Tab 巡檢 5,495 個停靠點，373 個元素沒有焦點外框 (I pressed Tab through all 5,495 stops on our site: the order is perfect and 373 of them show no focus ring)

@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-09](./daily/2026-12-09.md) — 演進 Wise 架構以支援全球帳戶 (Evolving Wise Architecture to Power a Global Account)
 - [2026-12-08](./daily/2026-12-08.md) — Amazon API Gateway 新增 API Portal，盤點 API 與 AI 端點 (Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints)
 - [2026-12-06](./daily/2026-12-06.md) — Webhook 接收可靠性實作：SHA-256 冪等鍵、指數退避與 SQLite WAL (Zero-Loss Webhooks: SHA-256 Idempotency, Exponential Backoff & SQLite WAL (+ Free Browser Lab))
 - [2026-12-04](./daily/2026-12-04.md) — CircleCI 擴充智慧測試：降低 CI/CD 成本並加速 AI 驅動開發 (CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development)
 - [2026-12-02](./daily/2026-12-02.md) — Node.js BullMQ 背景工作可靠性：避免重複扣款與漏單 (Reliable Background Jobs in Node.js with BullMQ: Paid Twice, Still No Cake)
 - [2026-11-30](./daily/2026-11-30.md) — 以薄型 Node.js 轉接層，讓 AI 代理安全讀取難以改寫的舊系統 (Putting an AI Agent in Front of a System You Can't Rewrite: A Thin Adapter in Node)
 - [2026-11-28](./daily/2026-11-28.md) — Xeno.JS Node.js 24 基準測試：比較 NestJS 與 node:http (Xeno.JS Benchmarks on Node.js 24: Comparing with NestJS and node:http)
-- [2026-11-26](./daily/2026-11-26.md) — 單一執行檔形式的 PostgreSQL 工具 (Minipg: PostgreSQL as a Single Executable)
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,6 +25,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-11-26](./archives/2026-11-page-1.md) — 單一執行檔形式的 PostgreSQL 工具 (Minipg: PostgreSQL as a Single Executable)
 - [2026-11-23](./archives/2026-11-page-1.md) — Webhook 簽章每 300 筆就有 1 筆失敗：問題出在 JSON 重序列化 (Our webhook signature check failed 1 in 300 events)
 - [2026-11-22](./archives/2026-11-page-1.md) — 舊日誌表中的 32 位整數，如何讓 Clickpost 訂單停擺 54 分鐘 (The column nobody monitored: how a 32-bit integer stopped Clickpost's orders for 54 minutes)
 - [2026-11-20](./archives/2026-11-page-1.md) — AWS Emulator 首週外部評測：服務保真度落差與 IAM 限制 (AWS Releases a Free Local Emulator of AWS Built Entirely by Agents)

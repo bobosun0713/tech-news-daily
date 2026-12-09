@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-09](./daily/2026-12-09.md) — ASP.NET 嚴重漏洞 NemesIIS 公開後數小時即出現利用嘗試 (Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure)
 - [2026-12-08](./daily/2026-12-08.md) — NHN Cloud 遭入侵牽連 PAYCO，逾 600 萬會員資料外洩；SAP 修補兩項 CVSS 10.0 漏洞
 - [2026-12-04](./daily/2026-12-04.md) — TWCERT/CC 通知疑似受 Operation ShadowCloud 影響組織並提供入侵指標
 - [2026-12-03](./daily/2026-12-03.md) — 鴻海證實資訊系統遭到攻擊，駭客聲稱竊得 55 GB 敏感資料並索討贖金
 - [2026-12-02](./daily/2026-12-02.md) — Django 6.1.4、6.0.11、5.2.20 修補七項安全漏洞 (Django security releases issued: 6.1.4, 6.0.11, and 5.2.20)
 - [2026-11-30](./daily/2026-11-30.md) — 美國空軍 Cloud One 多雲平臺遭入侵，影響範圍尚未明朗
 - [2026-11-26](./daily/2026-11-26.md) — 1Password 員工 GitHub 帳號遭入侵，部分客戶資料外洩 (Update on a security incident involving 1Password’s backend systems)
-- [2026-11-25](./daily/2026-11-25.md) — Hex.pm 套件登錄站遭 CVSS 10.0 漏洞入侵，六台伺服器受影響 (Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers)
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,5 +25,6 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-11-25](./archives/2026-11-page-1.md) — Hex.pm 套件登錄站遭 CVSS 10.0 漏洞入侵，六台伺服器受影響 (Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers)
 - [2026-11-24](./archives/2026-11-page-1.md) — Rackspace Spot 遭入侵，客戶 Kubernetes Secrets 可能外洩 (Rackspace Spot breach let hackers access customer Kubernetes secrets)
 <!-- ARCHIVE_INDEX_END -->
