@@ -8,10 +8,10 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [Vite 8.4.2：改善外掛診斷、Svelte 掃描與建置效能 (v8.4.2)](./frontend/daily/2026-12-08.md) |
-| ⚙️ 後端 | [Amazon API Gateway 新增 API Portal，盤點 API 與 AI 端點 (Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints)](./backend/daily/2026-12-08.md) |
-| 🤖 AI | [Nanolize Code with Agents：以代理精簡程式庫，同時保留行為 (Nanolize Code with Agents)](./ai/daily/2026-12-08.md) |
-| 🛡️ 資安 | [NHN Cloud 遭入侵牽連 PAYCO，逾 600 萬會員資料外洩；SAP 修補兩項 CVSS 10.0 漏洞](./security/daily/2026-12-08.md) |
+| 🎨 前端 | [以單一建置服務兩個網站：為桌面應用打造獨立入口 (One Build, Two Websites: Giving My Free Desktop App a Home of Its Own)](./frontend/daily/2026-12-09.md) |
+| ⚙️ 後端 | [演進 Wise 架構以支援全球帳戶 (Evolving Wise Architecture to Power a Global Account)](./backend/daily/2026-12-09.md) |
+| 🤖 AI | [AmphionLive：開源全雙工語音互動代理 (AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent)](./ai/daily/2026-12-09.md) |
+| 🛡️ 資安 | [ASP.NET 嚴重漏洞 NemesIIS 公開後數小時即出現利用嘗試 (Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure)](./security/daily/2026-12-09.md) |
 
 ---
 
