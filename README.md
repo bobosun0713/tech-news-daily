@@ -10,8 +10,8 @@
 |------|--------------|
 | 🎨 前端 | [以單一建置服務兩個網站：為桌面應用打造獨立入口 (One Build, Two Websites: Giving My Free Desktop App a Home of Its Own)](./frontend/daily/2026-12-09.md) |
 | ⚙️ 後端 | [演進 Wise 架構以支援全球帳戶 (Evolving Wise Architecture to Power a Global Account)](./backend/daily/2026-12-09.md) |
-| 🤖 AI | [AmphionLive：開源全雙工語音互動代理 (AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent)](./ai/daily/2026-12-09.md) |
-| 🛡️ 資安 | [ASP.NET 嚴重漏洞 NemesIIS 公開後數小時即出現利用嘗試 (Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure)](./security/daily/2026-12-09.md) |
+| 🤖 AI | [OpticsLab：LLM代理能執行實驗室實驗嗎？ (OpticsLab: Can LLM Agents Run Laboratory Experiments?)](./ai/daily/2026-12-10.md) |
+| 🛡️ 資安 | [Mirai問世十年仍主導IoT攻擊，網路攝影機攻擊量近增15倍](./security/daily/2026-12-10.md) |
 
 ---
 
