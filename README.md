@@ -9,9 +9,9 @@
 | 領域 | 今日最重要一則 |
 |------|--------------|
 | 🎨 前端 | [以單一建置服務兩個網站：為桌面應用打造獨立入口 (One Build, Two Websites: Giving My Free Desktop App a Home of Its Own)](./frontend/daily/2026-12-09.md) |
-| ⚙️ 後端 | [演進 Wise 架構以支援全球帳戶 (Evolving Wise Architecture to Power a Global Account)](./backend/daily/2026-12-09.md) |
-| 🤖 AI | [OpticsLab：LLM代理能執行實驗室實驗嗎？ (OpticsLab: Can LLM Agents Run Laboratory Experiments?)](./ai/daily/2026-12-10.md) |
-| 🛡️ 資安 | [Mirai問世十年仍主導IoT攻擊，網路攝影機攻擊量近增15倍](./security/daily/2026-12-10.md) |
+| ⚙️ 後端 | [Chainstack CLI 1.0.0：以命令列管理節點與存取規則 (Chainstack CLI 1.0.0)](./backend/daily/2026-12-11.md) |
+| 🤖 AI | [WeMM-Embedding-Omni：跨模態、任務與規模的通用嵌入模型 (WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales)](./ai/daily/2026-12-11.md) |
+| 🛡️ 資安 | [Fortinet網路管理平臺重大漏洞遭實際攻擊，IIS與F5另有零時差風險](./security/daily/2026-12-11.md) |
 
 ---
 
