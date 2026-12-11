@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-11](./daily/2026-12-11.md) — WeMM-Embedding-Omni：跨模態、任務與規模的通用嵌入模型 (WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales)
 - [2026-12-10](./daily/2026-12-10.md) — OpticsLab：LLM代理能執行實驗室實驗嗎？ (OpticsLab: Can LLM Agents Run Laboratory Experiments?)
 - [2026-12-09](./daily/2026-12-09.md) — AmphionLive：開源全雙工語音互動代理 (AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent)
 - [2026-12-08](./daily/2026-12-08.md) — Nanolize Code with Agents：以代理精簡程式庫，同時保留行為 (Nanolize Code with Agents)
 - [2026-12-04](./daily/2026-12-04.md) — Qwen4-35B-A3B 開放權重模型登場：原生百萬 token 多模態 MoE (Welcome Qwen 4: Cutting-edge intelligence on-device)
 - [2026-12-03](./daily/2026-12-03.md) — 綠燈 CI，錯誤仍在：LLM 代理消除警告卻保留 Bug (Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug)
 - [2026-12-02](./daily/2026-12-02.md) — Freehand：把 Bitter Lesson 帶進 Agent Harness (Freehand: The Bitter Lesson Comes to Agent Harnesses)
-- [2026-11-28](./daily/2026-11-28.md) — 以 ADB 操控 Android：不再反覆截圖或傾倒原始 XML (Driving Android Phones Over ADB Without Screenshot Loops or Raw XML Dumps)
 <!-- DAILY_INDEX_END -->
 ---
 
@@ -24,6 +24,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-11-28](./archives/2026-11-page-1.md) — 以 ADB 操控 Android：不再反覆截圖或傾倒原始 XML (Driving Android Phones Over ADB Without Screenshot Loops or Raw XML Dumps)
 - [2026-11-26](./archives/2026-11-page-1.md) — PyRUA-Dex：以程式代理學習雙手靈巧操作策略 (PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents)
 - [2026-11-25](./archives/2026-11-page-1.md) — OpenHands 1.46：團隊對話管理、意見回饋與 Git 同步控制 (v1.46.0)
 - [2026-11-24](./archives/2026-11-page-1.md) — AutoPILOT：即時遊戲的視覺代理 Harness (AutoPILOT: A Visual Agent Harness for Real-Time Gameplay)
