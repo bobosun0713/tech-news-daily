@@ -9,9 +9,9 @@
 | 領域 | 今日最重要一則 |
 |------|--------------|
 | 🎨 前端 | [以單一建置服務兩個網站：為桌面應用打造獨立入口 (One Build, Two Websites: Giving My Free Desktop App a Home of Its Own)](./frontend/daily/2026-12-09.md) |
-| ⚙️ 後端 | [Chainstack CLI 1.0.0：以命令列管理節點與存取規則 (Chainstack CLI 1.0.0)](./backend/daily/2026-12-11.md) |
+| ⚙️ 後端 | [AWS推出託管 Envoy 負載平衡器，提供 Nitro 隔離與自動修補 (AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation)](./backend/daily/2026-12-12.md) |
 | 🤖 AI | [WeMM-Embedding-Omni：跨模態、任務與規模的通用嵌入模型 (WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales)](./ai/daily/2026-12-11.md) |
-| 🛡️ 資安 | [Fortinet網路管理平臺重大漏洞遭實際攻擊，IIS與F5另有零時差風險](./security/daily/2026-12-11.md) |
+| 🛡️ 資安 | [HashiCorp HCP Terraform 遭未授權存取影響部分客戶；微軟揭露 ShadowWraith 後門](./security/daily/2026-12-12.md) |
 
 ---
 
