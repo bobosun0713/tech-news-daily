@@ -9,9 +9,9 @@
 | 領域 | 今日最重要一則 |
 |------|--------------|
 | 🎨 前端 | [以單一建置服務兩個網站：為桌面應用打造獨立入口 (One Build, Two Websites: Giving My Free Desktop App a Home of Its Own)](./frontend/daily/2026-12-09.md) |
-| ⚙️ 後端 | [AWS推出託管 Envoy 負載平衡器，提供 Nitro 隔離與自動修補 (AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation)](./backend/daily/2026-12-12.md) |
+| ⚙️ 後端 | [GTA VI 上市帶動 CloudFront 流量飆升 4.1 倍 (Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch)](./backend/daily/2026-12-13.md) |
 | 🤖 AI | [WeMM-Embedding-Omni：跨模態、任務與規模的通用嵌入模型 (WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales)](./ai/daily/2026-12-11.md) |
-| 🛡️ 資安 | [HashiCorp HCP Terraform 遭未授權存取影響部分客戶；微軟揭露 ShadowWraith 後門](./security/daily/2026-12-12.md) |
+| 🛡️ 資安 | [中國關聯駭客借尼泊爾洪災誘餌發動釣魚，鎖定逾 200 個組織 (China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200)](./security/daily/2026-12-13.md) |
 
 ---
 
