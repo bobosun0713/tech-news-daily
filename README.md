@@ -8,10 +8,10 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [以單一建置服務兩個網站：為桌面應用打造獨立入口 (One Build, Two Websites: Giving My Free Desktop App a Home of Its Own)](./frontend/daily/2026-12-09.md) |
-| ⚙️ 後端 | [GTA VI 上市帶動 CloudFront 流量飆升 4.1 倍 (Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch)](./backend/daily/2026-12-13.md) |
-| 🤖 AI | [WeMM-Embedding-Omni：跨模態、任務與規模的通用嵌入模型 (WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales)](./ai/daily/2026-12-11.md) |
-| 🛡️ 資安 | [中國關聯駭客借尼泊爾洪災誘餌發動釣魚，鎖定逾 200 個組織 (China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200)](./security/daily/2026-12-13.md) |
+| 🎨 前端 | [Vite 8.4.3：新增 Rolldown import map 支援並修正多項問題 (v8.4.3)](./frontend/daily/2026-12-14.md) |
+| ⚙️ 後端 | [Microsoft 365 大規模故障揭露雲端韌性與事故應變弱點 (Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response)](./backend/daily/2026-12-14.md) |
+| 🤖 AI | [GPT-6.3 Astra：原生影音理解與 Codex 持續執行模式 (Introducing GPT-6.3 Astra)](./ai/daily/2026-12-14.md) |
+| 🛡️ 資安 | [攻擊者利用 Vite 嚴重漏洞竊取 AI 開發工具憑證 (Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex)](./security/daily/2026-12-14.md) |
 
 ---
 
