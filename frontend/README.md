@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-15](./daily/2026-12-15.md) — Vite 8.4.4：錯誤定位與資產監看改進 (v8.4.4)
 - [2026-12-14](./daily/2026-12-14.md) — Vite 8.4.3：新增 Rolldown import map 支援並修正多項問題 (v8.4.3)
 - [2026-12-09](./daily/2026-12-09.md) — 以單一建置服務兩個網站：為桌面應用打造獨立入口 (One Build, Two Websites: Giving My Free Desktop App a Home of Its Own)
 - [2026-12-08](./daily/2026-12-08.md) — Vite 8.4.2：改善外掛診斷、Svelte 掃描與建置效能 (v8.4.2)
 - [2026-12-06](./daily/2026-12-06.md) — 免費瀏覽器工作室提供 20 款動態 Bento 元件 (I built a free in-browser studio for 20 animated bento widgets)
 - [2026-12-02](./daily/2026-12-02.md) — Vite + React 單頁應用實作逐路由預渲染與發布閘門 (How we prerendered a Vite + React SPA on Firebase Hosting for SEO without migrating to Next.js)
 - [2026-11-25](./daily/2026-11-25.md) — Vite 8.4.0-beta.2：改善外掛錯誤診斷並修正建置問題 (v8.4.0-beta.2)
-- [2026-11-24](./daily/2026-11-24.md) — W3C 首度發布游標驅動動畫草案 (First Public Working Draft: Pointer-driven Animations Module Level 1)
 <!-- DAILY_INDEX_END -->
 
 ---

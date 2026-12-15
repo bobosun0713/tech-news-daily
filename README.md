@@ -8,9 +8,9 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [Vite 8.4.3：新增 Rolldown import map 支援並修正多項問題 (v8.4.3)](./frontend/daily/2026-12-14.md) |
+| 🎨 前端 | [Vite 8.4.4：錯誤定位與資產監看改進 (v8.4.4)](./frontend/daily/2026-12-15.md) |
 | ⚙️ 後端 | [Microsoft 365 大規模故障揭露雲端韌性與事故應變弱點 (Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response)](./backend/daily/2026-12-14.md) |
-| 🤖 AI | [GPT-6.3 Astra：原生影音理解與 Codex 持續執行模式 (Introducing GPT-6.3 Astra)](./ai/daily/2026-12-14.md) |
+| 🤖 AI | [Sakana Code 與 Fugu Max v2：讓代理模型與 Harness 共演化 (Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents)](./ai/daily/2026-12-15.md) |
 | 🛡️ 資安 | [攻擊者利用 Vite 嚴重漏洞竊取 AI 開發工具憑證 (Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex)](./security/daily/2026-12-14.md) |
 
 ---

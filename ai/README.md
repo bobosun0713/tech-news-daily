@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-15](./daily/2026-12-15.md) — Sakana Code 與 Fugu Max v2：讓代理模型與 Harness 共演化 (Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents)
 - [2026-12-14](./daily/2026-12-14.md) — GPT-6.3 Astra：原生影音理解與 Codex 持續執行模式 (Introducing GPT-6.3 Astra)
 - [2026-12-11](./daily/2026-12-11.md) — WeMM-Embedding-Omni：跨模態、任務與規模的通用嵌入模型 (WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales)
 - [2026-12-10](./daily/2026-12-10.md) — OpticsLab：LLM代理能執行實驗室實驗嗎？ (OpticsLab: Can LLM Agents Run Laboratory Experiments?)
 - [2026-12-09](./daily/2026-12-09.md) — AmphionLive：開源全雙工語音互動代理 (AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent)
 - [2026-12-08](./daily/2026-12-08.md) — Nanolize Code with Agents：以代理精簡程式庫，同時保留行為 (Nanolize Code with Agents)
 - [2026-12-04](./daily/2026-12-04.md) — Qwen4-35B-A3B 開放權重模型登場：原生百萬 token 多模態 MoE (Welcome Qwen 4: Cutting-edge intelligence on-device)
-- [2026-12-03](./daily/2026-12-03.md) — 綠燈 CI，錯誤仍在：LLM 代理消除警告卻保留 Bug (Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug)
 <!-- DAILY_INDEX_END -->
 ---
 
