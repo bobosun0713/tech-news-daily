@@ -9,9 +9,9 @@
 | 領域 | 今日最重要一則 |
 |------|--------------|
 | 🎨 前端 | [Vite 8.4.4：錯誤定位與資產監看改進 (v8.4.4)](./frontend/daily/2026-12-15.md) |
-| ⚙️ 後端 | [Microsoft 365 大規模故障揭露雲端韌性與事故應變弱點 (Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response)](./backend/daily/2026-12-14.md) |
-| 🤖 AI | [Sakana Code 與 Fugu Max v2：讓代理模型與 Harness 共演化 (Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents)](./ai/daily/2026-12-15.md) |
-| 🛡️ 資安 | [攻擊者利用 Vite 嚴重漏洞竊取 AI 開發工具憑證 (Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex)](./security/daily/2026-12-14.md) |
+| ⚙️ 後端 | [免註冊起步、免遷移擴展：為 AI 程式代理提供可認領的 PostgreSQL (No signup to start, no migration to scale: claimable PostgreSQL for AI agents)](./backend/daily/2026-12-16.md) |
+| 🤖 AI | [Delta-Softmax 注意力：選擇性清除記憶並實現常數記憶體擴展 (Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling)](./ai/daily/2026-12-16.md) |
+| 🛡️ 資安 | [Cloudflare Workers 新增 OIDC 綁定，讓憑證不進應用程式記憶體 (You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers)](./security/daily/2026-12-16.md) |
 
 ---
 
