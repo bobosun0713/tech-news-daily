@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-16](./daily/2026-12-16.md) — Cloudflare Workers 以 OIDC 綁定隔離憑證；GitHub AI Scan 新增每週排程
 - [2026-12-14](./daily/2026-12-14.md) — 攻擊者利用 Vite 嚴重漏洞竊取 AI 開發工具憑證 (Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex)
 - [2026-12-13](./daily/2026-12-13.md) — 中國關聯駭客借尼泊爾洪災誘餌發動釣魚，鎖定逾 200 個組織 (China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200)
 - [2026-12-12](./daily/2026-12-12.md) — HashiCorp HCP Terraform 遭未授權存取影響部分客戶；微軟揭露 ShadowWraith 後門
 - [2026-12-11](./daily/2026-12-11.md) — Fortinet網路管理平臺重大漏洞遭實際攻擊，IIS與F5另有零時差風險
 - [2026-12-10](./daily/2026-12-10.md) — Mirai問世十年仍主導IoT攻擊，網路攝影機攻擊量近增15倍
 - [2026-12-09](./daily/2026-12-09.md) — ASP.NET 嚴重漏洞 NemesIIS 公開後數小時即出現利用嘗試 (Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure)
-- [2026-12-08](./daily/2026-12-08.md) — NHN Cloud 遭入侵牽連 PAYCO，逾 600 萬會員資料外洩；SAP 修補兩項 CVSS 10.0 漏洞
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,6 +25,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-12-08](./archives/2026-12-page-1.md) — NHN Cloud 遭入侵牽連 PAYCO，逾 600 萬會員資料外洩；SAP 修補兩項 CVSS 10.0 漏洞
 - [2026-12-04](./archives/2026-12-page-1.md) — TWCERT/CC 通知疑似受 Operation ShadowCloud 影響組織並提供入侵指標
 - [2026-12-03](./archives/2026-12-page-1.md) — 鴻海證實資訊系統遭到攻擊，駭客聲稱竊得 55 GB 敏感資料並索討贖金
 - [2026-12-02](./archives/2026-12-page-1.md) — Django 6.1.4、6.0.11、5.2.20 修補七項安全漏洞 (Django security releases issued: 6.1.4, 6.0.11, and 5.2.20)
