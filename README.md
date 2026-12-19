@@ -8,10 +8,10 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [Vite 8.4.4：錯誤定位與資產監看改進 (v8.4.4)](./frontend/daily/2026-12-15.md) |
-| ⚙️ 後端 | [免註冊起步、免遷移擴展：為 AI 程式代理提供可認領的 PostgreSQL (No signup to start, no migration to scale: claimable PostgreSQL for AI agents)](./backend/daily/2026-12-16.md) |
-| 🤖 AI | [Delta-Softmax 注意力：選擇性清除記憶並實現常數記憶體擴展 (Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling)](./ai/daily/2026-12-16.md) |
-| 🛡️ 資安 | [Cloudflare Workers 新增 OIDC 綁定，讓憑證不進應用程式記憶體 (You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers)](./security/daily/2026-12-16.md) |
+| 🎨 前端 | [HyperFrames 0.10.51：修正 iPhone 影片播放並強化 Studio 編輯 (v0.10.51)](./frontend/daily/2026-12-19.md) |
+| ⚙️ 後端 | [Doltgres 1.5.6：改善差異查詢效能與資料庫穩定性 (1.5.6)](./backend/daily/2026-12-19.md) |
+| 🤖 AI | [Unsloth 新增 Muse Glimmer 1.5 本地執行支援 (Meta Muse Glimmer 1.5)](./ai/daily/2026-12-19.md) |
+| 🛡️ 資安 | [Acronis cPanel 備份外掛兩項提權漏洞遭利用 (Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks)](./security/daily/2026-12-19.md) |
 
 ---
 
