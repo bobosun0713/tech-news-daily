@@ -9,8 +9,8 @@
 | 領域 | 今日最重要一則 |
 |------|--------------|
 | 🎨 前端 | [HyperFrames 0.10.51：修正 iPhone 影片播放並強化 Studio 編輯 (v0.10.51)](./frontend/daily/2026-12-19.md) |
-| ⚙️ 後端 | [Doltgres 1.5.6：改善差異查詢效能與資料庫穩定性 (1.5.6)](./backend/daily/2026-12-19.md) |
-| 🤖 AI | [Unsloth 新增 Muse Glimmer 1.5 本地執行支援 (Meta Muse Glimmer 1.5)](./ai/daily/2026-12-19.md) |
+| ⚙️ 後端 | [Webhook 出站派送：簽章與重試佇列 (Outbound Webhooks in B2B SaaS: Signatures & Retry Queues)](./backend/daily/2026-12-20.md) |
+| 🤖 AI | [為 AI 編碼代理打造復原功能 (How I built undo for AI coding agents)](./ai/daily/2026-12-20.md) |
 | 🛡️ 資安 | [Acronis cPanel 備份外掛兩項提權漏洞遭利用 (Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks)](./security/daily/2026-12-19.md) |
 
 ---
