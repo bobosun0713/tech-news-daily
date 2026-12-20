@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-20](./daily/2026-12-20.md) — Webhook 出站派送：簽章與重試佇列 (Outbound Webhooks in B2B SaaS: Signatures & Retry Queues)
 - [2026-12-19](./daily/2026-12-19.md) — Doltgres 1.5.6：改善差異查詢效能與資料庫穩定性 (1.5.6)
 - [2026-12-16](./daily/2026-12-16.md) — 免註冊起步、免遷移擴展：為 AI 程式代理提供可認領的 PostgreSQL (No signup to start, no migration to scale: claimable PostgreSQL for AI agents)
 - [2026-12-14](./daily/2026-12-14.md) — Microsoft 365 大規模故障揭露雲端韌性與事故應變弱點 (Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response)
 - [2026-12-13](./daily/2026-12-13.md) — GTA VI 上市帶動 CloudFront 流量飆升 4.1 倍 (Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch)
 - [2026-12-12](./daily/2026-12-12.md) — AWS推出託管 Envoy 負載平衡器，提供 Nitro 隔離與自動修補 (AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation)
 - [2026-12-11](./daily/2026-12-11.md) — Chainstack CLI 1.0.0：以命令列管理節點與存取規則 (Chainstack CLI 1.0.0)
-- [2026-12-09](./daily/2026-12-09.md) — 演進 Wise 架構以支援全球帳戶 (Evolving Wise Architecture to Power a Global Account)
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,6 +25,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-12-09](./archives/2026-12-page-1.md) — 演進 Wise 架構以支援全球帳戶 (Evolving Wise Architecture to Power a Global Account)
 - [2026-12-08](./archives/2026-12-page-1.md) — Amazon API Gateway 新增 API Portal，盤點 API 與 AI 端點 (Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints)
 - [2026-12-06](./archives/2026-12-page-1.md) — Webhook 接收可靠性實作：SHA-256 冪等鍵、指數退避與 SQLite WAL (Zero-Loss Webhooks: SHA-256 Idempotency, Exponential Backoff & SQLite WAL (+ Free Browser Lab))
 - [2026-12-04](./archives/2026-12-page-1.md) — CircleCI 擴充智慧測試：降低 CI/CD 成本並加速 AI 驅動開發 (CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development)
