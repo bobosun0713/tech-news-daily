@@ -8,10 +8,10 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [HyperFrames 0.10.51：修正 iPhone 影片播放並強化 Studio 編輯 (v0.10.51)](./frontend/daily/2026-12-19.md) |
-| ⚙️ 後端 | [Webhook 出站派送：簽章與重試佇列 (Outbound Webhooks in B2B SaaS: Signatures & Retry Queues)](./backend/daily/2026-12-20.md) |
-| 🤖 AI | [為 AI 編碼代理打造復原功能 (How I built undo for AI coding agents)](./ai/daily/2026-12-20.md) |
-| 🛡️ 資安 | [Acronis cPanel 備份外掛兩項提權漏洞遭利用 (Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks)](./security/daily/2026-12-19.md) |
+| 🎨 前端 | [Vite 8.4.5：支援 ES2026 建置目標並修正多項問題 (Release v8.4.5)](./frontend/daily/2026-12-21.md) |
+| ⚙️ 後端 | [Pinterest 重建 Guardian 即時濫用偵測平台，將索引欄位由 2 萬縮至 1,000 (Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns)](./backend/daily/2026-12-21.md) |
+| 🤖 AI | [vHarness：以微核心架構形式化驗證 AI 代理 Harness (vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture)](./ai/daily/2026-12-21.md) |
+| 🛡️ 資安 | [國泰世華網銀與智能助理遭攻擊，銀行稱已阻擋登入](./security/daily/2026-12-21.md) |
 
 ---
 
