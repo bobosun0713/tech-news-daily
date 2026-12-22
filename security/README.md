@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-22](./daily/2026-12-22.md) — PyMilvus 發布流程遭濫用，惡意套件瞄準雲端與 AI 開發憑證 (Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials)
 - [2026-12-21](./daily/2026-12-21.md) — 國泰世華網銀與智能助理遭攻擊，銀行稱已阻擋登入
 - [2026-12-19](./daily/2026-12-19.md) — Acronis cPanel 備份外掛兩項提權漏洞遭利用 (Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks)
 - [2026-12-16](./daily/2026-12-16.md) — Cloudflare Workers 以 OIDC 綁定隔離憑證；GitHub AI Scan 新增每週排程
 - [2026-12-14](./daily/2026-12-14.md) — 攻擊者利用 Vite 嚴重漏洞竊取 AI 開發工具憑證 (Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex)
 - [2026-12-13](./daily/2026-12-13.md) — 中國關聯駭客借尼泊爾洪災誘餌發動釣魚，鎖定逾 200 個組織 (China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200)
 - [2026-12-12](./daily/2026-12-12.md) — HashiCorp HCP Terraform 遭未授權存取影響部分客戶；微軟揭露 ShadowWraith 後門
-- [2026-12-11](./daily/2026-12-11.md) — Fortinet網路管理平臺重大漏洞遭實際攻擊，IIS與F5另有零時差風險
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,6 +25,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-12-11](./archives/2026-12-page-1.md) — Fortinet 網路管理平臺重大漏洞遭實際攻擊，IIS 與 F5 另有零時差風險
 - [2026-12-10](./archives/2026-12-page-1.md) — Mirai問世十年仍主導IoT攻擊，網路攝影機攻擊量近增15倍
 - [2026-12-09](./archives/2026-12-page-1.md) — ASP.NET 嚴重漏洞 NemesIIS 公開後數小時即出現利用嘗試 (Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure)
 - [2026-12-08](./archives/2026-12-page-1.md) — NHN Cloud 遭入侵牽連 PAYCO，逾 600 萬會員資料外洩；SAP 修補兩項 CVSS 10.0 漏洞
