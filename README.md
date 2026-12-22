@@ -8,10 +8,10 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [Vite 8.4.5：支援 ES2026 建置目標並修正多項問題 (Release v8.4.5)](./frontend/daily/2026-12-21.md) |
-| ⚙️ 後端 | [Pinterest 重建 Guardian 即時濫用偵測平台，將索引欄位由 2 萬縮至 1,000 (Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns)](./backend/daily/2026-12-21.md) |
-| 🤖 AI | [vHarness：以微核心架構形式化驗證 AI 代理 Harness (vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture)](./ai/daily/2026-12-21.md) |
-| 🛡️ 資安 | [國泰世華網銀與智能助理遭攻擊，銀行稱已阻擋登入](./security/daily/2026-12-21.md) |
+| 🎨 前端 | [Storybook 11.0.8：改善 Docgen 建置擷取與自訂條件處理 (Release v11.0.8)](./frontend/daily/2026-12-22.md) |
+| ⚙️ 後端 | [Honeycomb 將查詢運算從 Lambda Functions 遷至 Managed Instances，成本最多降 56% (Inside Honeycomb's Move From Lambda Functions to Managed Instances)](./backend/daily/2026-12-22.md) |
+| 🤖 AI | [自管理代理團隊展現集體智能，等成本基準勝過編排式團隊 (Self-Managing Agent Teams Achieve Collective Intelligence)](./ai/daily/2026-12-22.md) |
+| 🛡️ 資安 | [PyMilvus 發布流程遭濫用，惡意套件瞄準雲端與 AI 開發憑證 (Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials)](./security/daily/2026-12-22.md) |
 
 ---
 

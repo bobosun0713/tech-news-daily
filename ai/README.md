@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-22](./daily/2026-12-22.md) — 自管理代理團隊展現集體智能，等成本基準勝過編排式團隊 (Self-Managing Agent Teams Achieve Collective Intelligence)
 - [2026-12-21](./daily/2026-12-21.md) — vHarness：以微核心架構形式化驗證 AI 代理 Harness (vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture)
 - [2026-12-20](./daily/2026-12-20.md) — 為 AI 編碼代理打造復原功能 (How I built undo for AI coding agents)
 - [2026-12-19](./daily/2026-12-19.md) — Unsloth 新增 Muse Glimmer 1.5 本地執行支援 (Meta Muse Glimmer 1.5)
 - [2026-12-16](./daily/2026-12-16.md) — Delta-Softmax 注意力：選擇性清除記憶並實現常數記憶體擴展 (Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling)
 - [2026-12-15](./daily/2026-12-15.md) — Sakana Code 與 Fugu Max v2：讓代理模型與 Harness 共演化 (Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents)
 - [2026-12-14](./daily/2026-12-14.md) — GPT-6.3 Astra：原生影音理解與 Codex 持續執行模式 (Introducing GPT-6.3 Astra)
-- [2026-12-11](./daily/2026-12-11.md) — WeMM-Embedding-Omni：跨模態、任務與規模的通用嵌入模型 (WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales)
 <!-- DAILY_INDEX_END -->
 ---
 
@@ -24,6 +24,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-12-11](./archives/2026-12-page-1.md) — WeMM-Embedding-Omni：跨模態、任務與規模的通用嵌入模型 (WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales)
 - [2026-12-10](./archives/2026-12-page-1.md) — OpticsLab：LLM代理能執行實驗室實驗嗎？ (OpticsLab: Can LLM Agents Run Laboratory Experiments?)
 - [2026-12-09](./archives/2026-12-page-1.md) — AmphionLive：開源全雙工語音互動代理 (AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent)
 - [2026-12-08](./archives/2026-12-page-1.md) — Nanolize Code with Agents：以代理精簡程式庫，同時保留行為 (Nanolize Code with Agents)
