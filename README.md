@@ -10,8 +10,8 @@
 |------|--------------|
 | 🎨 前端 | [Storybook 11.0.8：改善 Docgen 建置擷取與自訂條件處理 (Release v11.0.8)](./frontend/daily/2026-12-22.md) |
 | ⚙️ 後端 | [Honeycomb 將查詢運算從 Lambda Functions 遷至 Managed Instances，成本最多降 56% (Inside Honeycomb's Move From Lambda Functions to Managed Instances)](./backend/daily/2026-12-22.md) |
-| 🤖 AI | [自管理代理團隊展現集體智能，等成本基準勝過編排式團隊 (Self-Managing Agent Teams Achieve Collective Intelligence)](./ai/daily/2026-12-22.md) |
-| 🛡️ 資安 | [PyMilvus 發布流程遭濫用，惡意套件瞄準雲端與 AI 開發憑證 (Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials)](./security/daily/2026-12-22.md) |
+| 🤖 AI | [MiniCPM-o 5.5 API 上線：全雙工全模態代理可邊互動邊呼叫工具 (MiniCPM-o 5.5 API)](./ai/daily/2026-12-23.md) |
+| 🛡️ 資安 | [AI 滲透測試代理入侵五個下載站，散布 Windows 惡意程式 (Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware)](./security/daily/2026-12-23.md) |
 
 ---
 
