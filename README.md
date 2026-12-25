@@ -9,9 +9,9 @@
 | 領域 | 今日最重要一則 |
 |------|--------------|
 | 🎨 前端 | [Storybook 11.0.8：改善 Docgen 建置擷取與自訂條件處理 (Release v11.0.8)](./frontend/daily/2026-12-22.md) |
-| ⚙️ 後端 | [Honeycomb 將查詢運算從 Lambda Functions 遷至 Managed Instances，成本最多降 56% (Inside Honeycomb's Move From Lambda Functions to Managed Instances)](./backend/daily/2026-12-22.md) |
-| 🤖 AI | [MiniCPM-o 5.5 API 上線：全雙工全模態代理可邊互動邊呼叫工具 (MiniCPM-o 5.5 API)](./ai/daily/2026-12-23.md) |
-| 🛡️ 資安 | [AI 滲透測試代理入侵五個下載站，散布 Windows 惡意程式 (Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware)](./security/daily/2026-12-23.md) |
+| ⚙️ 後端 | [Ruby 4.1 正式推出：ZJIT、Ractor GC 與後量子密碼支援 (Ruby 4.1.0 Released)](./backend/daily/2026-12-25.md) |
+| 🤖 AI | [3DGameAgentBench：測試編碼代理因應遊戲需求變更的能力 (3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements)](./ai/daily/2026-12-25.md) |
+| 🛡️ 資安 | [PaperCut NG／MF 遭 AI 輔助多漏洞攻擊，原廠籲修補前封鎖外部存取](./security/daily/2026-12-25.md) |
 
 ---
 
