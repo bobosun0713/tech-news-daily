@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-26](./daily/2026-12-26.md) — Nexi 資料外洩涉及約 42,000 筆交易，少數包含卡片安全碼 (Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs)
 - [2026-12-25](./daily/2026-12-25.md) — PaperCut NG／MF 遭 AI 輔助多漏洞攻擊，原廠籲修補前封鎖外部存取
 - [2026-12-23](./daily/2026-12-23.md) — AI 滲透測試代理入侵五個下載站，散布 Windows 惡意程式 (Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware)
 - [2026-12-22](./daily/2026-12-22.md) — PyMilvus 發布流程遭濫用，惡意套件瞄準雲端與 AI 開發憑證 (Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials)
 - [2026-12-21](./daily/2026-12-21.md) — 國泰世華網銀與智能助理遭攻擊，銀行稱已阻擋登入
 - [2026-12-19](./daily/2026-12-19.md) — Acronis cPanel 備份外掛兩項提權漏洞遭利用 (Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks)
 - [2026-12-16](./daily/2026-12-16.md) — Cloudflare Workers 以 OIDC 綁定隔離憑證；GitHub AI Scan 新增每週排程
-- [2026-12-14](./daily/2026-12-14.md) — 攻擊者利用 Vite 嚴重漏洞竊取 AI 開發工具憑證 (Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex)
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,6 +25,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-12-14](./archives/2026-12-page-1.md) — 攻擊者利用 Vite 嚴重漏洞竊取 AI 開發工具憑證 (Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex)
 - [2026-12-13](./archives/2026-12-page-1.md) — 中國關聯駭客借尼泊爾洪災誘餌發動釣魚，鎖定逾 200 個組織 (China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200)
 - [2026-12-12](./archives/2026-12-page-1.md) — HashiCorp HCP Terraform 遭未授權存取影響部分客戶；微軟揭露 ShadowWraith 後門
 - [2026-12-11](./archives/2026-12-page-1.md) — Fortinet 網路管理平臺重大漏洞遭實際攻擊，IIS 與 F5 另有零時差風險
