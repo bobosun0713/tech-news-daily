@@ -9,9 +9,9 @@
 | 領域 | 今日最重要一則 |
 |------|--------------|
 | 🎨 前端 | [Storybook 11.0.8：改善 Docgen 建置擷取與自訂條件處理 (Release v11.0.8)](./frontend/daily/2026-12-22.md) |
-| ⚙️ 後端 | [Ruby 4.1 正式推出：ZJIT、Ractor GC 與後量子密碼支援 (Ruby 4.1.0 Released)](./backend/daily/2026-12-25.md) |
-| 🤖 AI | [3DGameAgentBench：測試編碼代理因應遊戲需求變更的能力 (3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements)](./ai/daily/2026-12-25.md) |
-| 🛡️ 資安 | [PaperCut NG／MF 遭 AI 輔助多漏洞攻擊，原廠籲修補前封鎖外部存取](./security/daily/2026-12-25.md) |
+| ⚙️ 後端 | [Gin 1.13.0：支援 HTTP QUERY 並強化伺服器預設值 (v1.13.0)](./backend/daily/2026-12-26.md) |
+| 🤖 AI | [螞蟻集團開源 Ling-3.3-flash：百萬上下文多模態模型提升代理任務效率 (Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale)](./ai/daily/2026-12-26.md) |
+| 🛡️ 資安 | [Nexi 資料外洩涉及約 42,000 筆交易，少數包含卡片安全碼 (Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs)](./security/daily/2026-12-26.md) |
 
 ---
 
