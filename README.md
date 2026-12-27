@@ -8,7 +8,7 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [Storybook 11.0.8：改善 Docgen 建置擷取與自訂條件處理 (Release v11.0.8)](./frontend/daily/2026-12-22.md) |
+| 🎨 前端 | [TanStack Query 5.108.11：修正快取持久化與 React 錯誤邊界 (Release 2026-12-27 07:49)](./frontend/daily/2026-12-27.md) |
 | ⚙️ 後端 | [Gin 1.13.0：支援 HTTP QUERY 並強化伺服器預設值 (v1.13.0)](./backend/daily/2026-12-26.md) |
 | 🤖 AI | [螞蟻集團開源 Ling-3.3-flash：百萬上下文多模態模型提升代理任務效率 (Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale)](./ai/daily/2026-12-26.md) |
 | 🛡️ 資安 | [Nexi 資料外洩涉及約 42,000 筆交易，少數包含卡片安全碼 (Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs)](./security/daily/2026-12-26.md) |
