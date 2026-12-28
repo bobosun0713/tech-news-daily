@@ -8,10 +8,10 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [TanStack Query 5.108.11：修正快取持久化與 React 錯誤邊界 (Release 2026-12-27 07:49)](./frontend/daily/2026-12-27.md) |
-| ⚙️ 後端 | [Gin 1.13.0：支援 HTTP QUERY 並強化伺服器預設值 (v1.13.0)](./backend/daily/2026-12-26.md) |
-| 🤖 AI | [螞蟻集團開源 Ling-3.3-flash：百萬上下文多模態模型提升代理任務效率 (Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale)](./ai/daily/2026-12-26.md) |
-| 🛡️ 資安 | [Nexi 資料外洩涉及約 42,000 筆交易，少數包含卡片安全碼 (Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs)](./security/daily/2026-12-26.md) |
+| 🎨 前端 | [Vue I18n v11.7.2：修正小數複數索引與 petite-vue-i18n 型別 (v11.7.2)](./frontend/daily/2026-12-28.md) |
+| ⚙️ 後端 | [Uber 自動化生產環境故障切換測試：每月約 2,000 次、覆蓋近 500 項服務 (Uber Automates Production Failover Testing to Strengthen Service Resilience)](./backend/daily/2026-12-28.md) |
+| 🤖 AI | [Uspace：單一多模態模型整合串流空間推理與 3D 重建 (One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction)](./ai/daily/2026-12-28.md) |
+| 🛡️ 資安 | [Springer Nature 遭網攻後關閉多個出版平台，調查仍在進行 (Academic publishing giant Springer Nature hit by cyberattack)](./security/daily/2026-12-28.md) |
 
 ---
 
