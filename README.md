@@ -8,10 +8,10 @@
 
 | 領域 | 今日最重要一則 |
 |------|--------------|
-| 🎨 前端 | [Vue I18n v11.7.2：修正小數複數索引與 petite-vue-i18n 型別 (v11.7.2)](./frontend/daily/2026-12-28.md) |
-| ⚙️ 後端 | [Uber 自動化生產環境故障切換測試：每月約 2,000 次、覆蓋近 500 項服務 (Uber Automates Production Failover Testing to Strengthen Service Resilience)](./backend/daily/2026-12-28.md) |
-| 🤖 AI | [Uspace：單一多模態模型整合串流空間推理與 3D 重建 (One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction)](./ai/daily/2026-12-28.md) |
-| 🛡️ 資安 | [Springer Nature 遭網攻後關閉多個出版平台，調查仍在進行 (Academic publishing giant Springer Nature hit by cyberattack)](./security/daily/2026-12-28.md) |
+| 🎨 前端 | [Compiled React 2.1.1：批次插入樣式，避免冷啟動二次方重解析 (Compiled React 2.1.1)](./frontend/daily/2026-12-29.md) |
+| ⚙️ 後端 | [NestJS 12.8.0：大型應用啟動加速並修正多項回歸 (v12.8.0)](./backend/daily/2026-12-29.md) |
+| 🤖 AI | [LEND：借用目標注意力，讓推測解碼擴展至百萬上下文 (LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader)](./ai/daily/2026-12-29.md) |
+| 🛡️ 資安 | [Ansible Galaxy 遭零時差入侵，官方暫停服務並籲驗證套件 (Lava Uncovers Breach of Ansible’s Official Registry)](./security/daily/2026-12-29.md) |
 
 ---
 

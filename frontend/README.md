@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-29](./daily/2026-12-29.md) — Compiled React 2.1.1：批次插入樣式，避免冷啟動二次方重解析 (Compiled React 2.1.1)
 - [2026-12-28](./daily/2026-12-28.md) — Vue I18n v11.7.2：修正小數複數索引與 petite-vue-i18n 型別 (v11.7.2)
 - [2026-12-27](./daily/2026-12-27.md) — TanStack Query 5.108.11：修正快取持久化與 React 錯誤邊界 (Release 2026-12-27 07:49)
 - [2026-12-22](./daily/2026-12-22.md) — Storybook 11.0.8：改善 Docgen 建置擷取與自訂條件處理 (Release v11.0.8)
 - [2026-12-21](./daily/2026-12-21.md) — Vite 8.4.5：支援 ES2026 建置目標並修正多項問題 (Release v8.4.5)
 - [2026-12-19](./daily/2026-12-19.md) — HyperFrames 0.10.51：修正 iPhone 影片播放並強化 Studio 編輯 (v0.10.51)
 - [2026-12-15](./daily/2026-12-15.md) — Vite 8.4.4：錯誤定位與資產監看改進 (v8.4.4)
-- [2026-12-14](./daily/2026-12-14.md) — Vite 8.4.3：新增 Rolldown import map 支援並修正多項問題 (v8.4.3)
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,6 +25,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-12-14](./archives/2026-12-page-1.md) — Vite 8.4.3：新增 Rolldown import map 支援並修正多項問題 (v8.4.3)
 - [2026-12-09](./archives/2026-12-page-1.md) — 以單一建置服務兩個網站：為桌面應用打造獨立入口 (One Build, Two Websites: Giving My Free Desktop App a Home of Its Own)
 - [2026-12-08](./archives/2026-12-page-1.md) — Vite 8.4.2：改善外掛診斷、Svelte 掃描與建置效能 (v8.4.2)
 - [2026-12-06](./archives/2026-12-page-1.md) — 免費瀏覽器工作室提供 20 款動態 Bento 元件 (I built a free in-browser studio for 20 animated bento widgets)

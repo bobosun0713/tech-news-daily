@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2026-12-29](./daily/2026-12-29.md) — NestJS 12.8.0：大型應用啟動加速並修正多項回歸 (v12.8.0)
 - [2026-12-28](./daily/2026-12-28.md) — Uber 自動化生產環境故障切換測試：每月約 2,000 次、覆蓋近 500 項服務 (Uber Automates Production Failover Testing to Strengthen Service Resilience)
 - [2026-12-26](./daily/2026-12-26.md) — Gin 1.13.0：支援 HTTP QUERY 並強化伺服器預設值 (v1.13.0)
 - [2026-12-25](./daily/2026-12-25.md) — Ruby 4.1 正式推出：ZJIT、Ractor GC 與後量子密碼支援 (Ruby 4.1.0 Released)
 - [2026-12-22](./daily/2026-12-22.md) — Honeycomb 將查詢運算從 Lambda Functions 遷至 Managed Instances，成本最多降 56% (Inside Honeycomb's Move From Lambda Functions to Managed Instances)
 - [2026-12-21](./daily/2026-12-21.md) — Pinterest 重建 Guardian 即時濫用偵測平台，將索引欄位由 2 萬縮至 1,000 (Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns)
 - [2026-12-20](./daily/2026-12-20.md) — Webhook 出站派送：簽章與重試佇列 (Outbound Webhooks in B2B SaaS: Signatures & Retry Queues)
-- [2026-12-19](./daily/2026-12-19.md) — Doltgres 1.5.6：改善差異查詢效能與資料庫穩定性 (1.5.6)
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,6 +25,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-12-19](./archives/2026-12-page-1.md) — Doltgres 1.5.6：改善差異查詢效能與資料庫穩定性 (1.5.6)
 - [2026-12-16](./archives/2026-12-page-1.md) — 免註冊起步、免遷移擴展：為 AI 程式代理提供可認領的 PostgreSQL (No signup to start, no migration to scale: claimable PostgreSQL for AI agents)
 - [2026-12-14](./archives/2026-12-page-1.md) — Microsoft 365 大規模故障揭露雲端韌性與事故應變弱點 (Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response)
 - [2026-12-13](./archives/2026-12-page-1.md) — GTA VI 上市帶動 CloudFront 流量飆升 4.1 倍 (Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch)
