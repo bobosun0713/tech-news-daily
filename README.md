@@ -9,9 +9,9 @@
 | 領域 | 今日最重要一則 |
 |------|--------------|
 | 🎨 前端 | [Compiled React 2.1.1：批次插入樣式，避免冷啟動二次方重解析 (Compiled React 2.1.1)](./frontend/daily/2026-12-29.md) |
-| ⚙️ 後端 | [NestJS 12.8.0：大型應用啟動加速並修正多項回歸 (v12.8.0)](./backend/daily/2026-12-29.md) |
-| 🤖 AI | [LEND：借用目標注意力，讓推測解碼擴展至百萬上下文 (LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader)](./ai/daily/2026-12-29.md) |
-| 🛡️ 資安 | [Ansible Galaxy 遭零時差入侵，官方暫停服務並籲驗證套件 (Lava Uncovers Breach of Ansible’s Official Registry)](./security/daily/2026-12-29.md) |
+| ⚙️ 後端 | [PDF 問答工具的難題不在 AI，而在 PDF (I Built a PDF Q&A Tool. The Hard Part Wasn't the AI — It Was the PDFs.)](./backend/daily/2026-12-30.md) |
+| 🤖 AI | [代理如何直接改寫模型權重 (When Agents Can Rewrite Model Weights)](./ai/daily/2026-12-30.md) |
+| 🛡️ 資安 | [CISA 將四項遭利用弱點列入 KEV，涵蓋 GLPI、CAREL 與 Nu.Validator (CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach)](./security/daily/2026-12-30.md) |
 
 ---
 
