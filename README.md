@@ -9,9 +9,9 @@
 | 領域 | 今日最重要一則 |
 |------|--------------|
 | 🎨 前端 | [Compiled React 2.1.1：批次插入樣式，避免冷啟動二次方重解析 (Compiled React 2.1.1)](./frontend/daily/2026-12-29.md) |
-| ⚙️ 後端 | [PDF 問答工具的難題不在 AI，而在 PDF (I Built a PDF Q&A Tool. The Hard Part Wasn't the AI — It Was the PDFs.)](./backend/daily/2026-12-30.md) |
-| 🤖 AI | [代理如何直接改寫模型權重 (When Agents Can Rewrite Model Weights)](./ai/daily/2026-12-30.md) |
-| 🛡️ 資安 | [CISA 將四項遭利用弱點列入 KEV，涵蓋 GLPI、CAREL 與 Nu.Validator (CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach)](./security/daily/2026-12-30.md) |
+| ⚙️ 後端 | [複合唯一鍵未必能保護軟刪除資料：部分索引才限制有效帳號 (UNIQUE(email, deleted_at) Only Protects the Rows You Deleted)](./backend/daily/2026-12-31.md) |
+| 🤖 AI | [Dory2.0 4B：以共享迴圈與深度蒸餾擴展推論計算 (Dory2.0 4B: A Looped Language Model That Teaches Itself)](./ai/daily/2026-12-31.md) |
+| 🛡️ 資安 | [NSA、CISA 籲立即處理三類密碼系統：AI 研究促使美國加速轉向後量子密碼 (NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries)](./security/daily/2026-12-31.md) |
 
 ---
 
