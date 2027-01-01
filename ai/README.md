@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2027-01-01](./daily/2027-01-01.md) — webProgramBench：以跨層執行測試評估編碼代理重建真實應用 (webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?)
 - [2026-12-31](./daily/2026-12-31.md) — Dory2.0 4B：以共享迴圈與深度蒸餾擴展推論計算 (Dory2.0 4B: A Looped Language Model That Teaches Itself)
 - [2026-12-30](./daily/2026-12-30.md) — 代理如何直接改寫模型權重 (When Agents Can Rewrite Model Weights)
 - [2026-12-29](./daily/2026-12-29.md) — LEND：借用目標注意力，讓推測解碼擴展至百萬上下文 (LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader)
 - [2026-12-28](./daily/2026-12-28.md) — Uspace：單一多模態模型整合串流空間推理與 3D 重建 (One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction)
 - [2026-12-26](./daily/2026-12-26.md) — 螞蟻集團開源 Ling-3.3-flash：百萬上下文多模態模型提升代理任務效率 (Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale)
 - [2026-12-25](./daily/2026-12-25.md) — 3DGameAgentBench：測試編碼代理因應遊戲需求變更的能力 (3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements)
-- [2026-12-23](./daily/2026-12-23.md) — MiniCPM-o 5.5 API 上線：全雙工全模態代理可邊互動邊呼叫工具 (MiniCPM-o 5.5 API)
 <!-- DAILY_INDEX_END -->
 ---
 
@@ -24,6 +24,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-12-23](./archives/2026-12-page-1.md) — MiniCPM-o 5.5 API 上線：全雙工全模態代理可邊互動邊呼叫工具 (MiniCPM-o 5.5 API)
 - [2026-12-22](./archives/2026-12-page-1.md) — 自管理代理團隊展現集體智能，等成本基準勝過編排式團隊 (Self-Managing Agent Teams Achieve Collective Intelligence)
 - [2026-12-21](./archives/2026-12-page-1.md) — vHarness：以微核心架構形式化驗證 AI 代理 Harness (vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture)
 - [2026-12-20](./archives/2026-12-page-1.md) — 為 AI 編碼代理打造復原功能 (How I built undo for AI coding agents)
