@@ -10,13 +10,13 @@
 
 <!-- DAILY_INDEX_START -->
 
+- [2027-01-01](./daily/2027-01-01.md) — ThreatsDay：FBI 資料外洩、OpenSSH 修補與 AI 輔助勒索活動等事件 (ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories)
 - [2026-12-31](./daily/2026-12-31.md) — NSA、CISA 籲立即處理三類密碼系統：AI 研究促使美國加速轉向後量子密碼 (NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries)
 - [2026-12-30](./daily/2026-12-30.md) — CISA 將四項遭利用弱點列入 KEV，涵蓋 GLPI、CAREL 與 Nu.Validator (CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach)
 - [2026-12-29](./daily/2026-12-29.md) — Ansible Galaxy 遭零時差入侵，官方暫停服務並籲驗證套件 (Lava Uncovers Breach of Ansible’s Official Registry)
 - [2026-12-28](./daily/2026-12-28.md) — Springer Nature 遭網攻後關閉多個出版平台，調查仍在進行 (Academic publishing giant Springer Nature hit by cyberattack)
 - [2026-12-26](./daily/2026-12-26.md) — Nexi 資料外洩涉及約 42,000 筆交易，少數包含卡片安全碼 (Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs)
 - [2026-12-25](./daily/2026-12-25.md) — PaperCut NG／MF 遭 AI 輔助多漏洞攻擊，原廠籲修補前封鎖外部存取
-- [2026-12-23](./daily/2026-12-23.md) — AI 滲透測試代理入侵五個下載站，散布 Windows 惡意程式 (Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware)
 <!-- DAILY_INDEX_END -->
 
 ---
@@ -25,6 +25,7 @@
 
 <!-- ARCHIVE_INDEX_START -->
 
+- [2026-12-23](./archives/2026-12-page-1.md) — AI 滲透測試代理入侵五個下載站，散布 Windows 惡意程式 (Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware)
 - [2026-12-22](./archives/2026-12-page-1.md) — PyMilvus 發布流程遭濫用，惡意套件瞄準雲端與 AI 開發憑證 (Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials)
 - [2026-12-21](./archives/2026-12-page-1.md) — 國泰世華網銀與智能助理遭攻擊，銀行稱已阻擋登入 (【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清)
 - [2026-12-19](./archives/2026-12-page-1.md) — Acronis cPanel 備份外掛兩項提權漏洞遭利用 (Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks)

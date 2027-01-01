@@ -10,8 +10,8 @@
 |------|--------------|
 | 🎨 前端 | [Compiled React 2.1.1：批次插入樣式，避免冷啟動二次方重解析 (Compiled React 2.1.1)](./frontend/daily/2026-12-29.md) |
 | ⚙️ 後端 | [複合唯一鍵未必能保護軟刪除資料：部分索引才限制有效帳號 (UNIQUE(email, deleted_at) Only Protects the Rows You Deleted)](./backend/daily/2026-12-31.md) |
-| 🤖 AI | [Dory2.0 4B：以共享迴圈與深度蒸餾擴展推論計算 (Dory2.0 4B: A Looped Language Model That Teaches Itself)](./ai/daily/2026-12-31.md) |
-| 🛡️ 資安 | [NSA、CISA 籲立即處理三類密碼系統：AI 研究促使美國加速轉向後量子密碼 (NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries)](./security/daily/2026-12-31.md) |
+| 🤖 AI | [webProgramBench：以跨層執行測試評估編碼代理重建真實應用 (webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?)](./ai/daily/2027-01-01.md) |
+| 🛡️ 資安 | [ThreatsDay：FBI 資料外洩、OpenSSH 修補與 AI 輔助勒索活動等事件 (ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories)](./security/daily/2027-01-01.md) |
 
 ---
 
