@@ -11,7 +11,7 @@
 | 🎨 前端 | [Compiled React 2.1.1：批次插入樣式，避免冷啟動二次方重解析 (Compiled React 2.1.1)](./frontend/daily/2026-12-29.md) |
 | ⚙️ 後端 | [複合唯一鍵未必能保護軟刪除資料：部分索引才限制有效帳號 (UNIQUE(email, deleted_at) Only Protects the Rows You Deleted)](./backend/daily/2026-12-31.md) |
 | 🤖 AI | [webProgramBench：以跨層執行測試評估編碼代理重建真實應用 (webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?)](./ai/daily/2027-01-01.md) |
-| 🛡️ 資安 | [ThreatsDay：FBI 資料外洩、OpenSSH 修補與 AI 輔助勒索活動等事件 (ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories)](./security/daily/2027-01-01.md) |
+| 🛡️ 資安 | [d0wnp0ur 利用鏈鎖定 iOS 27，遭入侵網站可觸發免互動攻擊 (New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction)](./security/daily/2027-01-02.md) |
 
 ---
 
